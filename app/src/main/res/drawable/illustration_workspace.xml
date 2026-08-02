@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="280dp" android:height="220dp"
+    android:viewportWidth="280" android:viewportHeight="220">
+    <!-- soft background blob -->
+    <path android:fillColor="#F5F3FC" android:pathData="M40,180 Q20,120 60,70 Q110,10 180,20 Q250,30 250,100 Q250,170 190,195 Q100,220 40,180 Z"/>
+    <!-- desk -->
+    <path android:fillColor="#4B13BF" android:pathData="M50,150 L230,150 L230,162 L50,162 Z"/>
+    <path android:fillColor="#581AFA" android:pathData="M60,162 L70,190 L80,190 L74,162 Z"/>
+    <path android:fillColor="#581AFA" android:pathData="M200,162 L210,190 L220,190 L206,162 Z"/>
+    <!-- monitor -->
+    <path android:fillColor="#1B1330" android:pathData="M110,95 L180,95 L180,140 L110,140 Z"/>
+    <path android:fillColor="#0F9FDC" android:pathData="M116,101 L174,101 L174,134 L116,134 Z"/>
+    <path android:fillColor="#1B1330" android:pathData="M138,140 L152,140 L152,150 L138,150 Z"/>
+    <!-- chair -->
+    <path android:fillColor="#581AFA" android:pathData="M40,110 Q40,90 60,90 Q80,90 80,110 L80,140 Q80,150 60,150 Q40,150 40,140 Z"/>
+    <!-- plant -->
+    <path android:fillColor="#0F9FDC" android:pathData="M215,120 Q205,100 215,85 Q225,100 215,120 Z"/>
+    <path android:fillColor="#0F9FDC" android:pathData="M215,120 Q230,105 235,90 Q225,110 215,120 Z"/>
+    <path android:fillColor="#4B13BF" android:pathData="M205,120 L225,120 L222,150 L208,150 Z"/>
+    <!-- cup -->
+    <path android:fillColor="#4B13BF" android:pathData="M95,150 L108,150 L106,162 L97,162 Z"/>
+</vector>

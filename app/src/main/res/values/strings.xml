@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Deir Hub Link</string>
+
+    <!-- Splash -->
+    <string name="splash_title">مساحة عمل تُلهم إنجازك</string>
+    <string name="splash_subtitle">احجز مساحة عملك بسهولة وانضم إلى مجتمع من المبدعين ورواد الأعمال.</string>
+    <string name="btn_start_now">ابدأ الآن</string>
+    <string name="btn_login">تسجيل الدخول</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_title">مرونة تناسب أسلوبك</string>
+    <string name="onboarding_subtitle">اختر من بين مساحات عمل متنوعة تناسب احتياجاتك اليومية أو الطويلة.</string>
+    <string name="btn_next">التالي</string>
+    <string name="btn_skip">تخطي</string>
+
+    <!-- Auth -->
+    <string name="login_welcome">مرحباً بعودتك!</string>
+    <string name="login_subtitle">سعداء برؤيتك مجدداً</string>
+    <string name="label_email">البريد الإلكتروني</string>
+    <string name="hint_email">أدخل بريدك الإلكتروني</string>
+    <string name="label_password">كلمة المرور</string>
+    <string name="hint_password">أدخل كلمة المرور</string>
+    <string name="remember_me">تذكرني</string>
+    <string name="forgot_password">نسيت كلمة المرور؟</string>
+    <string name="no_account">ليس لديك حساب؟</string>
+    <string name="create_account">إنشاء حساب</string>
+
+    <string name="signup_title">إنشاء حساب جديد</string>
+    <string name="signup_subtitle">أنشئ حسابك لتبدأ</string>
+    <string name="label_full_name">الاسم الكامل</string>
+    <string name="hint_full_name">أدخل اسمك الكامل</string>
+    <string name="label_phone">رقم الجوال</string>
+    <string name="hint_phone">05xxxxxxxx</string>
+    <string name="label_confirm_password">تأكيد كلمة المرور</string>
+    <string name="hint_confirm_password">أعد إدخال كلمة المرور</string>
+    <string name="btn_create_account">إنشاء حساب</string>
+    <string name="have_account">لديك حساب بالفعل؟</string>
+    <string name="terms_full_text">أوافق على الشروط والأحكام وسياسة الخصوصية</string>
+
+    <!-- Home -->
+    <string name="welcome">مرحباً!</string>
+    <string name="home_question">ما مساحة العمل التي تناسب يومك؟</string>
+    <string name="search_hint">ابحث عن مساحة عمل</string>
+    <string name="explore_spaces">استكشف المساحات</string>
+    <string name="view_all">عرض الكل</string>
+
+    <string name="space_private_office">مكتب خاص</string>
+    <string name="space_private_desc">مساحة هادئة وخاصة</string>
+    <string name="space_shared_office">مكتب مشترك</string>
+    <string name="space_shared_desc">بيئة عمل مفتوحة وتعاونية</string>
+    <string name="space_meeting_room">قاعة اجتماعات</string>
+    <string name="space_meeting_desc">مجهزة للاجتماعات</string>
+
+    <!-- Bottom nav -->
+    <string name="nav_home">الرئيسية</string>
+    <string name="nav_bookings">الحجوزات</string>
+    <string name="nav_favorites">المفضلة</string>
+    <string name="nav_profile">الملف الشخصي</string>
+
+    <!-- Profile -->
+    <string name="account_summary">ملخص الحساب</string>
+    <string name="my_bookings">حجوزاتي</string>
+    <string name="favorites">المفضلة</string>
+    <string name="saved_addresses">العناوين المحفوظة</string>
+    <string name="contact_methods">طرق التواصل</string>
+    <string name="notifications">الإشعارات</string>
+    <string name="help_support">المساعدة والدعم</string>
+    <string name="about_app">عن التطبيق</string>
+    <string name="logout">تسجيل الخروج</string>
+
+    <!-- Edit profile -->
+    <string name="edit_profile_title">تعديل الملف الشخصي</string>
+    <string name="label_new_password">كلمة مرور جديدة (اختياري)</string>
+    <string name="hint_new_password">اتركه فارغاً إذا لا تريد تغييره</string>
+    <string name="save_changes">حفظ التغييرات</string>
+
+    <!-- Validation / messages -->
+    <string name="error_empty_fields">يرجى ملء جميع الحقول</string>
+    <string name="error_invalid_email">يرجى إدخال بريد إلكتروني صحيح</string>
+    <string name="error_invalid_phone">يرجى إدخال رقم جوال صحيح يبدأ بـ 05</string>
+    <string name="error_password_short">كلمة المرور يجب أن تكون 6 أحرف على الأقل</string>
+    <string name="error_password_mismatch">كلمة المرور غير متطابقة</string>
+    <string name="error_terms_not_accepted">يرجى الموافقة على الشروط والأحكام</string>
+    <string name="error_email_exists">هذا البريد الإلكتروني مسجل مسبقاً</string>
+    <string name="error_invalid_credentials">البريد الإلكتروني أو كلمة المرور غير صحيحة</string>
+    <string name="success_login">تم تسجيل الدخول بنجاح</string>
+    <string name="success_signup">تم إنشاء الحساب بنجاح</string>
+    <string name="success_save">تم حفظ التغييرات بنجاح</string>
+    <string name="success_logout">تم تسجيل الخروج بنجاح</string>
+
+    <!-- Features (under development) -->
+    <string name="under_development">هذه الصفحة قيد التطوير</string>
+
+</resources>

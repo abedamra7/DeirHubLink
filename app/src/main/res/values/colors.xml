@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="brand_purple_dark">#4B13BF</color>
+    <color name="brand_purple">#581AFA</color>
+    <color name="brand_cyan">#0F9FDC</color>
+
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+
+    <color name="text_primary">#1B1330</color>
+    <color name="text_secondary">#6F6B85</color>
+    <color name="text_hint">#A6A2BD</color>
+
+    <color name="surface">#FFFFFF</color>
+    <color name="surface_alt">#F5F3FC</color>
+    <color name="stroke_light">#E6E1F7</color>
+
+    <color name="input_bg">#F6F5FC</color>
+    <color name="input_stroke">#E3DEF7</color>
+
+    <color name="success">#20C997</color>
+    <color name="danger">#E5484D</color>
+
+    <color name="overlay_dark">#33000000</color>
+</resources>
